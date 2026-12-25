@@ -6,7 +6,7 @@
   <meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
   <meta name="googlebot" content="noindex, nofollow, noarchive, nosnippet">
   <title>In loving memory of YEWAH TCHUISSEU Donald Raymond</title>
-  <link rel="stylesheet" href="assets/style.css?v=tabs2">
+  <link rel="stylesheet" href="assets/style.css?v=yt1">
 </head>
 <body>
   <div class="wrap">
@@ -233,7 +233,7 @@
       <h2>Videos</h2>
       <div class="video-list" id="video-list"></div>
       <noscript>
-        <p class="video-label">Please turn on JavaScript to play the videos here, or open them in Google Drive.</p>
+        <p class="video-label">Please turn on JavaScript to play the videos here, or watch them on YouTube: <a href="https://youtu.be/ZFNN7gQtEi0" target="_blank" rel="noopener">Part 1A on YouTube</a> · <a href="https://youtu.be/_gB7ranV7c4" target="_blank" rel="noopener">Part 1B on YouTube</a> · <a href="https://youtu.be/ygZe7Jx8sH0" target="_blank" rel="noopener">Part 1C on YouTube</a> · <a href="https://youtu.be/1Sd2q-FA0Lg" target="_blank" rel="noopener">Part 2A on YouTube</a> · <a href="https://youtu.be/jPOj3NYFKHU" target="_blank" rel="noopener">Part 2C on YouTube</a></p>
       </noscript>
     </section>
 
@@ -254,11 +254,11 @@
 
   <script type="application/json" id="memorial-videos">
   [
-    {"part":"1A","title":"Mortuary gathering, procession, and church service","duration":"40 min","embed":"https://drive.google.com/file/d/1Jocj6H2o2D4B8ro9CMfc09Om3oSshQ9c/preview","open":"https://drive.google.com/file/d/1Jocj6H2o2D4B8ro9CMfc09Om3oSshQ9c/view","openLabel":"Open in Google Drive"},
-    {"part":"1B","title":"Church service","duration":"40 min","embed":"https://drive.google.com/file/d/1bDaNx9e-YanEv4aFwGeNA9X4W47TBGbr/preview","open":"https://drive.google.com/file/d/1bDaNx9e-YanEv4aFwGeNA9X4W47TBGbr/view","openLabel":"Open in Google Drive"},
-    {"part":"1C","title":"Church service","duration":"40 min","embed":"https://drive.google.com/file/d/11INQuFtWsF0LNGWwIMYWKOZna7vP0ecK/preview","open":"https://drive.google.com/file/d/11INQuFtWsF0LNGWwIMYWKOZna7vP0ecK/view","openLabel":"Open in Google Drive"},
-    {"part":"2A","title":"Journey and viewing of the casket","duration":"31 min","embed":"https://drive.google.com/file/d/1W_0JlvyaXsM2UF_2qdcy1mC3TY4LcRRz/preview","open":"https://drive.google.com/file/d/1W_0JlvyaXsM2UF_2qdcy1mC3TY4LcRRz/view","openLabel":"Open in Google Drive"},
-    {"part":"2C","title":"Burial and graveside gathering","duration":"31 min","embed":"https://drive.google.com/file/d/1Y_RAZUkZu0qnHCTxfKGaGcjEV5MXVhQI/preview","open":"https://drive.google.com/file/d/1Y_RAZUkZu0qnHCTxfKGaGcjEV5MXVhQI/view","openLabel":"Open in Google Drive"}
+    {"part": "1A", "title": "Mortuary gathering, procession, and church service", "duration": "40 min", "youtube": "ZFNN7gQtEi0", "embed": "https://www.youtube-nocookie.com/embed/ZFNN7gQtEi0?rel=0&autoplay=1&playsinline=1", "open": "https://youtu.be/ZFNN7gQtEi0", "openLabel": "Watch on YouTube"},
+    {"part": "1B", "title": "Church service", "duration": "40 min", "youtube": "_gB7ranV7c4", "embed": "https://www.youtube-nocookie.com/embed/_gB7ranV7c4?rel=0&autoplay=1&playsinline=1", "open": "https://youtu.be/_gB7ranV7c4", "openLabel": "Watch on YouTube"},
+    {"part": "1C", "title": "Church service", "duration": "40 min", "youtube": "ygZe7Jx8sH0", "embed": "https://www.youtube-nocookie.com/embed/ygZe7Jx8sH0?rel=0&autoplay=1&playsinline=1", "open": "https://youtu.be/ygZe7Jx8sH0", "openLabel": "Watch on YouTube"},
+    {"part": "2A", "title": "Journey and viewing of the casket", "duration": "31 min", "youtube": "1Sd2q-FA0Lg", "embed": "https://www.youtube-nocookie.com/embed/1Sd2q-FA0Lg?rel=0&autoplay=1&playsinline=1", "open": "https://youtu.be/1Sd2q-FA0Lg", "openLabel": "Watch on YouTube"},
+    {"part": "2C", "title": "Burial and graveside gathering", "duration": "31 min", "youtube": "jPOj3NYFKHU", "embed": "https://www.youtube-nocookie.com/embed/jPOj3NYFKHU?rel=0&autoplay=1&playsinline=1", "open": "https://youtu.be/jPOj3NYFKHU", "openLabel": "Watch on YouTube"}
   ]
   </script>
 
@@ -284,18 +284,29 @@
           '<h3>Part ' + esc(v.part) + ' <span class="duration-badge">' + esc(v.duration) + '</span></h3>' +
           '<p class="video-label">' + esc(v.title) + '</p>' +
           '<div class="video-frame">' +
-            '<button type="button" class="video-play" data-embed="' + esc(v.embed) + '" data-title="Part ' + esc(v.part) + ', ' + esc(v.title) + '">Play video</button>' +
+            '<button type="button" class="video-play" data-embed="' + esc(v.embed) + '" data-title="Part ' + esc(v.part) + ', ' + esc(v.title) + '" aria-label="Play Part ' + esc(v.part) + '">' +
+              '<img class="video-poster" src="https://i.ytimg.com/vi/' + esc(v.youtube) + '/maxresdefault.jpg" data-fallback="https://i.ytimg.com/vi/' + esc(v.youtube) + '/hqdefault.jpg" alt="">' +
+              '<span class="video-play-badge" aria-hidden="true"></span>' +
+            '</button>' +
           '</div>' +
-          '<p class="video-links"><a href="' + esc(v.open) + '" target="_blank" rel="noopener">' + esc(v.openLabel || "Open in Google Drive") + '</a></p>' +
+          '<p class="video-links"><a href="' + esc(v.open) + '" target="_blank" rel="noopener">' + esc(v.openLabel || "Watch on YouTube") + '</a></p>' +
         '</article>';
       }).join("");
       list.setAttribute("data-ready", "1");
+      list.querySelectorAll(".video-poster").forEach(function (img) {
+        img.addEventListener("error", function () {
+          var fb = img.getAttribute("data-fallback");
+          if (fb) { img.removeAttribute("data-fallback"); img.src = fb; }
+          else { img.remove(); }
+        });
+      });
       list.querySelectorAll(".video-play").forEach(function (btn) {
         btn.addEventListener("click", function () {
           var frame = document.createElement("iframe");
           frame.src = btn.getAttribute("data-embed");
           frame.title = btn.getAttribute("data-title");
-          frame.setAttribute("allow", "autoplay; fullscreen");
+          frame.setAttribute("allow", "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share");
+          frame.setAttribute("referrerpolicy", "strict-origin-when-cross-origin");
           frame.setAttribute("allowfullscreen", "");
           frame.setAttribute("loading", "lazy");
           btn.replaceWith(frame);
